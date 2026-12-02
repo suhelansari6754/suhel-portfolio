@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="The portfolio of Suhel Ansari — selected work, experience, and ways to connect.">
+  <title>Suhel Ansari — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f5f4ef;--ink:#172b27;--muted:#68716c;--green:#245c4b;--lime:#d9f06e;--line:#d9ddd5;--white:#fffefa;--serif:Georgia,serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 56px));margin:auto}
+    .topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.06em;font-size:19px}.brand span{color:var(--green)}.nav{display:flex;gap:34px;align-items:center;font-size:13px;color:#52605a}.nav a:hover{color:var(--green)}.nav .contact-link{padding:11px 17px;background:var(--ink);color:white;border-radius:3px}
+    .hero{padding:96px 0 74px;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}.eyebrow,.section-tag{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}.eyebrow{display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:27px;height:1px;background:var(--green)}h1{font:600 clamp(56px,8vw,98px)/.98 Manrope,sans-serif;letter-spacing:-.085em;margin:24px 0 22px}.hero-name{display:block;color:var(--green)}.intro{font-size:17px;line-height:1.7;color:#58645e;max-width:520px;margin:0}.actions{display:flex;gap:12px;margin-top:31px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 19px;font-size:13px;font-weight:600;border-radius:3px}.btn-primary{background:var(--green);color:#fff}.btn-outline{border:1px solid #aeb8af}.btn:hover{transform:translateY(-2px);transition:.2s}.btn svg{width:14px;height:14px}
+    .portrait{min-height:420px;position:relative;background:#dfe6d9;overflow:hidden;border-radius:3px}.portrait:before{content:'';position:absolute;inset:13px;border:1px solid rgba(36,92,75,.22)}.portrait-art{position:absolute;inset:0;background:radial-gradient(ellipse at 54% 39%,#f2d7b7 0 15%,transparent 15.5%),radial-gradient(ellipse at 54% 67%,#285648 0 29%,transparent 29.5%),linear-gradient(145deg,#e7eadf 0%,#c7d4c4 100%)}.portrait-art:before{content:'';position:absolute;width:98px;height:120px;border-radius:48% 48% 42% 42%;background:#d1a27e;left:calc(54% - 49px);top:25%}.portrait-art:after{content:'';position:absolute;width:188px;height:200px;border-radius:48% 48% 8px 8px;background:#245c4b;left:calc(54% - 94px);top:53%}.portrait-label{position:absolute;left:32px;bottom:27px;color:#234b3e;font:11px 'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase}.portrait-label:before{content:'✳';margin-right:9px;color:#668d64;font-size:15px}.portrait-note{position:absolute;right:29px;top:28px;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:.14em;color:#536c5e;text-transform:uppercase}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;display:flex;align-items:center;justify-content:space-between;color:#768078;font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}.ticker span{display:flex;align-items:center;gap:15px}.ticker i{width:5px;height:5px;border-radius:50%;background:#9cab85}
+    section.content{padding:94px 0}.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:42px}.section-head h2{font:600 clamp(34px,5vw,52px)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin:13px 0 0}.section-head p{max-width:310px;color:var(--muted);line-height:1.65;font-size:14px;margin:0}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project{background:var(--white);border:1px solid #e4e5de;padding:14px}.project-visual{height:260px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#e6ece4}.project:nth-child(2) .project-visual{background:#e9e2d7}.project:nth-child(3) .project-visual{background:#e5e5ee}.project:nth-child(4) .project-visual{background:#e6eae1}.mock{width:72%;height:72%;background:#fffefa;box-shadow:0 10px 35px #172b2715;border:1px solid #e7e8e2;padding:17px;position:relative}.mock-bar{height:6px;width:40%;background:#d8e1d7;border-radius:4px;margin-bottom:13px}.mock-title{height:17px;width:72%;background:#284e41;border-radius:2px;margin-bottom:8px}.mock-copy{height:5px;width:90%;background:#d9ded7;margin:5px 0}.mock-copy.short{width:59%}.mock-blocks{display:flex;gap:8px;margin-top:17px}.mock-blocks i{height:75px;flex:1;background:#edf0e9}.mock-blocks i:nth-child(2){background:#d7e3d3}.project:nth-child(2) .mock-title{background:#a66e4c}.project:nth-child(3) .mock-title{background:#60648c}.project:nth-child(4) .mock-title{background:#bd9d41}.project-meta{display:flex;justify-content:space-between;align-items:center;padding:20px 5px 8px}.project-meta h3{font:600 20px Manrope,sans-serif;letter-spacing:-.04em;margin:0}.project-meta p{margin:7px 0 0;color:var(--muted);font-size:13px}.project-arrow{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:16px}
+    .calc-visual{background:#e8ebe4!important}.calculator{width:238px;background:#172b27;padding:13px;border-radius:8px;box-shadow:0 14px 30px #172b2730}.calculator output{height:57px;background:#f5f4ef;border-radius:4px;margin-bottom:10px;display:flex;align-items:center;justify-content:flex-end;padding:0 12px;font:500 26px 'DM Mono',monospace;color:#172b27;overflow:hidden}.calc-keys{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.calc-keys button{height:35px;border:0;border-radius:4px;background:#f5f4ef;color:#172b27;font:500 14px 'DM Sans',sans-serif;cursor:pointer}.calc-keys button:hover{background:#d9f06e}.calc-keys .equals{grid-column:4;grid-row:4 / span 2;background:#d9f06e}.calc-keys .zero{grid-column:1 / span 2}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:start}.about h2{font:600 clamp(36px,5vw,56px)/1.02 Manrope,sans-serif;letter-spacing:-.07em;margin:14px 0}.about-copy{font-size:18px;line-height:1.7;color:#59655e}.about-copy p{margin:0 0 18px}.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:29px}.skills span{padding:9px 12px;border:1px solid #cbd2c8;border-radius:2px;font:10px 'DM Mono',monospace;color:#45584e;text-transform:uppercase;letter-spacing:.04em}
+    .experience{background:#e9ece4}.timeline{border-top:1px solid #cbd1c8}.role{display:grid;grid-template-columns:160px 1fr 180px;gap:25px;padding:25px 0;border-bottom:1px solid #cbd1c8;align-items:start}.role time{font:11px 'DM Mono',monospace;color:#69766e;padding-top:5px}.role h3{font:600 19px Manrope,sans-serif;margin:0 0 6px;letter-spacing:-.03em}.role p{font-size:13px;color:var(--muted);margin:0;line-height:1.6}.role .company{text-align:right;font-size:13px;color:#52645a;padding-top:4px}
+    .contact{background:var(--green);color:white}.contact .section-tag{color:var(--lime)}.contact-grid{display:grid;grid-template-columns:1fr .7fr;gap:50px;align-items:end}.contact h2{font:600 clamp(44px,7vw,78px)/.98 Manrope,sans-serif;letter-spacing:-.08em;margin:15px 0 20px}.contact p{color:#d0ddd5;line-height:1.7;max-width:430px}.contact .btn{background:var(--lime);color:var(--ink);margin-top:12px}.contact-details{border-top:1px solid #ffffff40}.contact-details a{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid #ffffff40;color:#e7efe9;font-size:13px}.contact-details span{font:10px 'DM Mono',monospace;color:#b8c9be;text-transform:uppercase;letter-spacing:.08em}.footer{background:var(--green);border-top:1px solid #ffffff30;padding:20px 0 26px;color:#c5d2c9;font:10px 'DM Mono',monospace}.footer-inner{display:flex;justify-content:space-between}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.topbar{height:66px}.nav{gap:15px;font-size:12px}.nav a:nth-child(2),.nav a:nth-child(3){display:none}.nav .contact-link{padding:9px 12px}.hero{padding:63px 0 48px;grid-template-columns:1fr;gap:38px}.hero h1{font-size:clamp(58px,15vw,88px)}.intro{font-size:15px}.portrait{min-height:350px}.ticker{gap:14px;overflow:hidden;white-space:nowrap}.ticker span:nth-child(n+3){display:none}section.content{padding:67px 0}.section-head{display:block;margin-bottom:28px}.section-head p{margin-top:16px}.work-grid{grid-template-columns:1fr;gap:14px}.project-visual{height:220px}.about{grid-template-columns:1fr;gap:10px}.role{grid-template-columns:95px 1fr;gap:14px}.role .company{grid-column:2;text-align:left;padding-top:0}.contact-grid{grid-template-columns:1fr;gap:35px}.footer-inner{gap:10px;flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="Suhel Ansari home">SA<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a class="contact-link" href="#contact">Let’s talk ↗</a></nav>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Portfolio · 2026</div>
+        <h1>Suhel<span class="hero-name">Ansari.</span></h1>
+        <p class="intro">I’m a <strong>[your profession]</strong> who turns thoughtful ideas into clear, useful work. I care about good craft, curious thinking, and making a meaningful difference.</p>
+        <div class="actions"><a class="btn btn-primary" href="#work">Explore my work <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6"/></svg></a><a class="btn btn-outline" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="portrait" aria-label="Abstract portrait placeholder"><div class="portrait-art"></div><div class="portrait-note">A little about me · 2026</div><div class="portrait-label">Curious by nature · focused by design</div></div>
+    </div>
+    <div class="wrap ticker"><span><i></i> Based in Lucknow, India</span><span><i></i> Available for select opportunities</span><span><i></i> Thoughtful work, made with care</span></div>
+    <section class="wrap content" id="work">
+      <div class="section-head"><div><div class="section-tag">01 / Selected work</div><h2>Projects with purpose.</h2></div><p>A few concept projects that show how I think, what I value, and the kind of work I love to do.</p></div>
+      <div class="work-grid">
+        <article class="project"><div class="project-visual"><div class="mock"><div class="mock-bar"></div><div class="mock-title"></div><div class="mock-copy"></div><div class="mock-copy short"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-meta"><div><h3>FocusFlow</h3><p>Productivity dashboard concept · 2026</p></div><a class="project-arrow" href="#contact" aria-label="Ask about Project One">↗</a></div></article>
+        <article class="project"><div class="project-visual"><div class="mock"><div class="mock-bar"></div><div class="mock-title"></div><div class="mock-copy"></div><div class="mock-copy short"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-meta"><div><h3>LocalLoop</h3><p>Community discovery app concept · 2025</p></div><a class="project-arrow" href="#contact" aria-label="Ask about Project Two">↗</a></div></article>
+        <article class="project"><div class="project-visual"><div class="mock"><div class="mock-bar"></div><div class="mock-title"></div><div class="mock-copy"></div><div class="mock-copy short"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-meta"><div><h3>GreenSteps</h3><p>Sustainability tracker concept · 2025</p></div><a class="project-arrow" href="#contact" aria-label="Ask about Project Three">↗</a></div></article>
+        <article class="project"><div class="project-visual"><div class="mock"><div class="mock-bar"></div><div class="mock-title"></div><div class="mock-copy"></div><div class="mock-copy short"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-meta"><div><h3>Good Ground</h3><p>Brand identity concept for a local café · 2024</p></div><a class="project-arrow" href="#contact" aria-label="Ask about Project Four">↗</a></div></article>
+        <article class="project">
+          <div class="project-visual calc-visual">
+            <div class="calculator" aria-label="Simple calculator">
+              <output id="calc-display" aria-live="polite">0</output>
+              <div class="calc-keys">
+                <button type="button" data-calc="clear">AC</button>
+                <button type="button" data-calc="operator" value="/">÷</button>
+                <button type="button" data-calc="operator" value="*">×</button>
+                <button type="button" data-calc="operator" value="-">−</button>
+                <button type="button" data-calc="digit" value="7">7</button>
+                <button type="button" data-calc="digit" value="8">8</button>
+                <button type="button" data-calc="digit" value="9">9</button>
+                <button type="button" data-calc="operator" value="+">+</button>
+                <button type="button" data-calc="digit" value="4">4</button>
+                <button type="button" data-calc="digit" value="5">5</button>
+                <button type="button" data-calc="digit" value="6">6</button>
+                <button type="button" data-calc="digit" value="1">1</button>
+                <button type="button" data-calc="digit" value="2">2</button>
+                <button type="button" data-calc="digit" value="3">3</button>
+                <button type="button" data-calc="equals" class="equals">=</button>
+                <button type="button" data-calc="digit" value="0" class="zero">0</button>
+                <button type="button" data-calc="digit" value=".">.</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div><h3>Simple Calculator</h3><p>Interactive calculator · HTML, CSS &amp; JavaScript · 2026</p></div>
+            <a class="project-arrow" href="#calc-display" aria-label="Use the Simple Calculator">↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="content" id="about"><div class="wrap about"><div><div class="section-tag">02 / A bit about me</div><h2>Good work starts with good questions.</h2></div><div class="about-copy"><p>I’m Suhel, a [your profession or area of focus] with a practical mindset and a love for solving meaningful problems. I bring people and ideas together to make work that feels considered and works in the real world.</p><p>When I’m not working, you’ll find me [a personal interest or hobby]. I’m always open to meeting thoughtful people and exploring interesting ideas.</p><div class="skills"><span>[Core skill]</span><span>[Core skill]</span><span>[Core skill]</span><span>[Tool or specialty]</span><span>[Tool or specialty]</span></div></div></div></section>
+    <section class="content experience" id="experience"><div class="wrap"><div class="section-head"><div><div class="section-tag">03 / The journey</div><h2>Experience & learning.</h2></div><p>A short snapshot of where I’ve been and what I’ve learned along the way.</p></div><div class="timeline">
+      <div class="role"><time>[2023 — Present]</time><div><h3>[Your role]</h3><p>[One sentence about your contribution, focus, or impact.]</p></div><div class="company">[Company / Organization]</div></div>
+      <div class="role"><time>[2021 — 2023]</time><div><h3>[Previous role]</h3><p>[One sentence about your contribution, focus, or impact.]</p></div><div class="company">[Company / Organization]</div></div>
+      <div class="role"><time>[2017 — 2021]</time><div><h3>[Degree or qualification]</h3><p>[Field of study, distinction, or a relevant detail.]</p></div><div class="company">[School / University]</div></div>
+    </div></div></section>
+    <section class="content contact" id="contact"><div class="wrap contact-grid"><div><div class="section-tag">04 / Start a conversation</div><h2>Have something<br>good in mind?</h2><p>I’d love to hear what you’re working on. Reach out and let’s see what we can make happen.</p><a class="btn" href="mailto:sajid92589298@gmail.com">Email me <span>↗</span></a></div><div class="contact-details"><a href="mailto:sajid92589298@gmail.com"><span>Email</span>sajid92589298@gmail.com ↗</a><a href="https://www.linkedin.com/in/suhel-ansari-43b9a9428?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noreferrer"><span>LinkedIn</span>Connect with me ↗</a><a href="https://github.com/suhelansari342" target="_blank" rel="noreferrer"><span>GitHub</span>See my work ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Suhel Ansari</span><span>Made with care · Lucknow, India</span><a href="#top">Back to top ↑</a></div></footer>
+  <script>
+    (() => {
+      const display = document.getElementById('calc-display');
+      const keys = document.querySelector('.calc-keys');
+      let shown = '0', stored = null, op = null, fresh = false;
+      const render = () => { display.textContent = shown.length > 12 ? Number(shown).toPrecision(8) : shown; };
+      const calculate = (a, b, sign) => sign === '+' ? a + b : sign === '-' ? a - b : sign === '*' ? a * b : b === 0 ? NaN : a / b;
+      keys.addEventListener('click', event => {
+        const key = event.target.closest('button');
+        if (!key) return;
+        const kind = key.dataset.calc;
+        const value = key.value;
+        if (kind === 'clear') {
+          shown = '0';
+          stored = null;
+          op = null;
+          fresh = false;
+        } else if (kind === 'digit') {
+          if (fresh || shown === 'Error') {
+            shown = value === '.' ? '0.' : value;
+            fresh = false;
+          } else if (value === '.') {
+            if (!shown.includes('.')) shown += '.';
+          } else {
+            shown = shown === '0' ? value : shown + value;
+          }
+        } else if (kind === 'operator') {
+          if (op && !fresh) shown = String(calculate(stored, Number(shown), op));
+          stored = Number(shown);
+          op = value;
+          fresh = true;
+        } else if (kind === 'equals' && op) {
+          shown = String(calculate(stored, Number(shown), op));
+          stored = null;
+          op = null;
+          fresh = true;
+        }
+        if (shown === 'NaN' || shown === 'Infinity' || shown === '-Infinity') shown = 'Error';
+        render();
+      });
+    })();
+  </script>
+</body>
+<!-- THIS WEBSITE MADE BY MANJESH -->
+</html>
